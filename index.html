@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ensayo PAES — Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <main class="container">
+        <h1>Ensayo PAES — Demo</h1>
+
+        <div class="controls">
+            <label>
+                Tiempo (min):
+                <input id="timeMinutes" type="number" min="10" max="180" value="90" />
+            </label>
+            <button id="startBtn">Iniciar ensayo (50 preguntas)</button>
+            <button id="restartBtn" class="hidden">Reiniciar</button>
+        </div>
+
+        <div id="statusBar" class="status hidden">
+            <div>Pregunta <span id="currentIndex">0</span>/<span id="totalQuestions">0</span></div>
+            <div>Tiempo restante: <span id="timer">00:00:00</span></div>
+            <div>Puntaje actual: <strong id="liveScore">0</strong></div>
+        </div>
+
+        <section id="quizArea" class="hidden">
+            <div id="questionBox" class="question-box"></div>
+            <ul id="optionsList" class="options"></ul>
+            <div class="nav">
+                <button id="prevBtn">Anterior</button>
+                <button id="nextBtn">Siguiente</button>
+                <button id="finishBtn" class="danger">Terminar</button>
+            </div>
+        </section>
+
+        <section id="resultArea" class="hidden">
+            <h2>Resultado final</h2>
+            <p>Puntaje: <strong id="finalScore">0</strong> / <span id="maxScore">0</span></p>
+            <p>Porcentaje: <strong id="percentage">0%</strong></p>
+            <div id="answersReview"></div>
+        </section>
+
+        <footer>
+            <small>Reemplaza las preguntas en <code>questions.json</code> con el temario 2025 para ajustar contenido.</small>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

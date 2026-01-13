@@ -1,0 +1,107 @@
+
+[
+  [
+  {"question":"En una tienda, el precio de un producto aumenta un 12%. Si antes costaba $25.000, ¿cuál es su nuevo precio?","options":["$27.000","$28.000","$30.000","$25.120"],"correct":0},
+
+  {"question":"Si f(x)=3x−5, ¿cuál es el valor de f(4)?","options":["7","5","12","3"],"correct":0},
+
+  {"question":"En un terreno rectangular de 12 m por 18 m, ¿cuál es su área?","options":["216 m²","144 m²","30 m²","96 m²"],"correct":0},
+
+  {"question":"Se lanza un dado justo. ¿Cuál es la probabilidad de obtener un número mayor que 4?","options":["1/6","2/6","3/6","4/6"],"correct":1},
+
+  {"question":"Una función lineal tiene pendiente 3 y pasa por (0,−2). ¿Cuál es su ecuación?","options":["y=3x−2","y=3x+2","y=x/3−2","y=2x+3"],"correct":0},
+
+  {"question":"Si 5x−7=18, ¿cuál es el valor de x?","options":["3","4","5","6"],"correct":1},
+
+  {"question":"El volumen de un cubo es 64 m³. ¿Cuál es la longitud de su arista?","options":["2 m","4 m","6 m","8 m"],"correct":1},
+
+  {"question":"Si un auto viaja a 90 km/h durante 2.5 horas, ¿qué distancia recorre?","options":["115 km","180 km","225 km","90 km"],"correct":2},
+
+  {"question":"El 40% de un número es 32. ¿Cuál es el número?","options":["60","70","80","90"],"correct":2},
+
+  {"question":"Si g(x)=x²−9, ¿cuál es la imagen de x=5?","options":["25","16","-4","34"],"correct":3},
+
+  {"question":"Una empresa produce 1200 unidades al mes. Si aumenta su producción en 15%, ¿cuánto producirá?","options":["1350","1380","1420","1500"],"correct":1},
+
+  {"question":"La mediana del conjunto {3,7,2,9,11} es","options":["7","9","5","6"],"correct":0},
+
+  {"question":"¿Cuál es el valor de 3^(2) · 3^(3)?","options":["3^5","3^6","3^1","3^3"],"correct":0},
+
+  {"question":"Si un triángulo tiene lados 6 cm, 6 cm y 10 cm, es","options":["equilátero","rectángulo","isósceles","escaleno"],"correct":2},
+
+  {"question":"Un televisor baja de $400.000 a $340.000. ¿Cuál es el porcentaje de descuento?","options":["10%","12%","15%","20%"],"correct":2},
+
+  {"question":"El gráfico de una función tiene pendiente negativa. Esto implica que la relación es","options":["directa","inversa","constante","nula"],"correct":1},
+
+  {"question":"Si 2x + 8 = 3x − 5, entonces x vale","options":["5","8","13","−13"],"correct":0},
+
+  {"question":"En un curso, las notas de cuatro estudiantes son 4.0, 5.5, 6.0 y 4.5. ¿Cuál es el promedio?","options":["5.0","5.25","4.75","5.5"],"correct":2},
+
+  {"question":"El perímetro de un círculo de radio 7 es (use π≈3.14)","options":["43.96","21.98","14","49"],"correct":0},
+
+  {"question":"¿Cuál es la pendiente de la recta que pasa por (2,5) y (6,17)?","options":["2","3","4","6"],"correct":2},
+
+  {"question":"Si un número aumenta desde 80 a 100, el aumento porcentual es","options":["20%","22%","25%","18%"],"correct":0},
+
+  {"question":"La moda del conjunto {4,4,2,3,5,5,5,2} es","options":["2","4","5","3"],"correct":2},
+
+  {"question":"Si h(x)=4−x, ¿para qué valor de x se cumple h(x)=1?","options":["2","3","1","−1"],"correct":1},
+
+  {"question":"Una recta tiene ecuación y = −2x + 6. Su intercepto en el eje y es","options":["6","−6","−2","0"],"correct":0},
+
+  {"question":"Si una figura tiene simetría central, al rotarla 180°","options":["cambia","no cambia","se invierte","se reduce"],"correct":1},
+
+  {"question":"El área de un triángulo con base 14 y altura 10 es","options":["70","140","24","84"],"correct":0},
+
+  {"question":"En un colegio, 40% practica deporte A y 25% deporte B. Si no hay traslape, el porcentaje que practica A o B es","options":["55%","65%","40%","25%"],"correct":0},
+
+  {"question":"Si √x = 11, entonces x es","options":["22","33","66","121"],"correct":3},
+
+  {"question":"La razón entre 8 y 20 es","options":["2/5","4/5","5/2","1/2"],"correct":0},
+
+  {"question":"Un rectángulo tiene largo doble que su ancho. Si su perímetro es 36, el largo mide","options":["6","8","12","10"],"correct":2},
+
+  {"question":"Si f(x)=2x y g(x)=x+4, entonces f(g(3)) es","options":["7","10","14","6"],"correct":2},
+
+  {"question":"La probabilidad de obtener un número par al lanzar un dado es","options":["1/6","2/6","3/6","4/6"],"correct":2},
+
+  {"question":"¿Cuál es el valor de 6×10³?","options":["6000","600","60","0.006"],"correct":0},
+
+  {"question":"Si el vértice de una parábola está en (0,−4), entonces su mínimo es","options":["0","−4","4","depende"],"correct":1},
+
+  {"question":"El volumen de un cilindro de radio 5 y altura 12 es","options":["300π","60π","120π","25π"],"correct":0},
+
+  {"question":"En una encuesta, 18 personas prefieren A y 12 prefieren B. ¿Qué porcentaje prefiere A?","options":["30%","40%","50%","60%"],"correct":3},
+
+  {"question":"Si 4^(x)=64, ¿cuál es x?","options":["2","3","4","6"],"correct":1},
+
+  {"question":"El punto medio entre (−4,2) y (6,10) es","options":["(1,6)","(2,8)","(1,8)","(0,5)"],"correct":0},
+
+  {"question":"La pendiente de la recta paralela a y=5x−2 es","options":["5","−2","0","1/5"],"correct":0},
+
+  {"question":"Si el precio de un producto baja 25%, el factor de multiplicación es","options":["0.25","0.5","0.75","1.25"],"correct":2},
+
+  {"question":"El resultado de (3×10²)+(5×10¹) es","options":["350","305","3005","35"],"correct":0},
+
+  {"question":"En un triángulo rectángulo, si los catetos miden 9 y 12, la hipotenusa mide","options":["15","17","21","20"],"correct":0},
+
+  {"question":"Si x e y son directamente proporcionales y x=6 cuando y=9, entonces cuando x=10, y vale","options":["12","15","18","20"],"correct":1},
+
+  {"question":"La desviación estándar mide","options":["tendencia central","dispersión","proporción","razón"],"correct":1},
+
+  {"question":"Si una función es constante, su pendiente es","options":["0","1","negativa","positiva"],"correct":0},
+
+  {"question":"El mínimo común múltiplo de 6 y 8 es","options":["12","18","24","48"],"correct":2},
+
+  {"question":"Si una población crece exponencialmente, su gráfica tiene forma","options":["recta","parábola","curva creciente","curva decreciente"],"correct":2},
+
+  {"question":"¿Cuál es el área de un cuadrado con diagonal 10?","options":["50","100","25","75"],"correct":0},
+
+  {"question":"Si ∠A y ∠B son suplementarios y ∠A = 130°, entonces ∠B es","options":["40°","50°","30°","60°"],"correct":0},
+
+  {"question":"Una bicicleta pasa de 18 km/h a 27 km/h. El aumento porcentual es","options":["33%","40%","50%","25%"],"correct":0},
+
+  {"question":"En una función cuadrática, si a>0, la parábola","options":["abre hacia abajo","abre hacia arriba","no tiene vértice","es lineal"],"correct":1}
+]
+
+]
